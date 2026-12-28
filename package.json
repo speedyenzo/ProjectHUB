@@ -1,0 +1,15 @@
+{
+  "name": "projecthub",
+  "version": "1.0.0",
+  "description": "a website to manage projects",
+  "license": "ISC",
+  "author": "Arkajit Bagchi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3"
+  }
+}
