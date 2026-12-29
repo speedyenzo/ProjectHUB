@@ -1,0 +1,20 @@
+const express = require("express");
+const cors = require("cors")
+const app = express();
+
+//configurations
+app.use(express.json({ limit: "16kb" }));
+
+//cors configurations
+app.use(cors({
+  origin: process.env.CORS_ORIGIN,
+  methods: ["GET", "POST", "DELETE", "PATCH", "PUT", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+}));
+
+//importing the routes
+const HealthCheckRouter = require("./routers/healthcheck.routes.js");
+
+app.use("/api/v1/healthcheck", HealthCheckRouter);
+
+module.exports = app;
