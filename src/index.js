@@ -1,4 +1,4 @@
-require('dotenv').config({
+require("dotenv").config({
   path: "./.env",
 });
 
@@ -11,8 +11,8 @@ connectDB()
   .then(() => {
     app.listen(port, () => {
       console.log(`listening on http://localhost:${port}`);
-    })
+    });
   })
-  .catch(err => {
+  .catch((err) => {
     console.log("error while connecting to the database", err);
   });

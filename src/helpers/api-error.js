@@ -1,10 +1,5 @@
-class APIErrors extends Error{
-  constructor(
-    statusCode,
-    message,
-    errors = [],
-    stack = ""
-  ) {
+class APIErrors extends Error {
+  constructor(statusCode, message, errors = [], stack = "") {
     super(message);
     this.statusCode = statusCode;
     this.message = message;
@@ -14,7 +9,7 @@ class APIErrors extends Error{
     if (stack) {
       this.stack = stack;
     } else {
-       Error.captureStackTrace(this, this.constructor);
+      Error.captureStackTrace(this, this.constructor);
     }
   }
 }

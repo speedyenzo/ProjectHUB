@@ -8,6 +8,6 @@ const connectDB = async () => {
     console.log("fatal : Failed to connect to DataBase", err);
     process.exit(1);
   }
-}
+};
 
 module.exports = connectDB;
