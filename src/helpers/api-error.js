@@ -13,3 +13,5 @@ class APIErrors extends Error {
     }
   }
 }
+
+module.exports = APIErrors;

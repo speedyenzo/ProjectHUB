@@ -16,7 +16,9 @@ app.use(
 
 //importing the routes
 const HealthCheckRouter = require("./routers/healthcheck.routes.js");
+const UserRouter = require("./routers/user.routers.js");
 
 app.use("/api/v1/healthcheck", HealthCheckRouter);
+app.use("/api/v1/auth", UserRouter);
 
 module.exports = app;

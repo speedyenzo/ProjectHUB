@@ -58,14 +58,13 @@ const UserSchema = new mongoose.Schema(
 
 //password hashing
 UserSchema.pre("save", async function (next) {
-  if (!UserSchema.isModified("password")) return next();
+  if (!this.isModified("password")) return;
 
   this.password = await bcrypt.hash(this.password, 10);
-  next();
 });
 
 //method to check Password == StoredHashPassword
-UserSchema.methods.isPasswordCorrect(async function (password) {
+UserSchema.methods.isPasswordCorrect = (async function (password) {
   return await bcrypt.compare(password, this.password);
 });
 
