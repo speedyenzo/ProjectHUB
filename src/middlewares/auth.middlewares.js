@@ -8,7 +8,7 @@ const jwt = require("jsonwebtoken");
  * Validate the token
  * Decode the token using JWT
  * get the user from the database
- * passon the user to req
+ * pass on the user to req
  */
 const verifyJWT = AsyncHandler(async (req, res, next) => {
   const token =
